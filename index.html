@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loox Art Hub — Luxury Interiors & Art</title>
+    <meta name="description" content="Loox Art Hub delivers creative, customized, original artwork and art consulting for architects, interior designers, hospitality, and corporates.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="page-loader">
+        <div class="loader-logo">
+            <span class="logo-main">LOOX</span>
+            <span class="logo-sub">ART HUB</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav" id="site-nav">
+        <a href="index.html" class="nav-logo" id="nav-logo">
+            <span class="logo-main">LOOX</span>
+            <span class="logo-sub">ART HUB</span>
+        </a>
+        <div class="nav-links" id="nav-links-desktop">
+            <a href="index.html" class="active">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="clients.html">Our Clients</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="nav-icons">
+            <button class="nav-icon-btn" title="Search">🔍</button>
+            <button class="nav-icon-btn" title="Account">👤</button>
+            <button class="nav-icon-btn" title="Cart">🛍️</button>
+            <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="clients.html">Our Clients</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="main-hero">
+        <div class="hero-bg">
+            <img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM.jpeg" alt="Featured Exhibition Art">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tags">MURAL &middot; INDOOR &middot; OUTDOOR</p>
+            <h1 class="hero-title">Luxury<br>Interiors <em>&</em><br>Art</h1>
+            <p class="hero-subtitle">Discover the bestsellers that have captured the hearts of our customers with their perfect blend of functionality and style.</p>
+            <div class="hero-meta">
+                <div class="meta-block">
+                    <span class="meta-label">EXHIBITION</span>
+                    <span class="meta-value">Ongoing</span>
+                </div>
+                <div class="meta-block">
+                    <span class="meta-label">CURATED BY</span>
+                    <span class="meta-value">Dhruv Kapoor</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="collections.html" class="btn btn-outline-gold">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SLIDESHOW SECTION — All 5 slides from looxhub.com -->
+        <section class="hero-slideshow" id="hero-slideshow">
+            <div class="slide active" data-index="0">
+                <div class="slide-bg"><img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM.jpeg" alt="Luxury Interiors"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2 class="serif">Our Art pieces tell a story</h2>
+                    <p>We don't just sell ordinary paintings. Our work is crafted with deep care and precision.</p>
+                    <a href="collections.html" class="btn btn-outline-gold">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide" data-index="1">
+                <div class="slide-bg"><img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM (2).jpeg" alt="Unveil Art"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2 class="serif">Unveil Your Artistic Self With Us</h2>
+                    <p>Introducing our latest products, made especially for the season. Shop your favorites before they're gone!</p>
+                    <a href="collections.html" class="btn btn-outline-gold">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide" data-index="2">
+                <div class="slide-bg"><img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.51 PM.jpeg" alt="Sculptures"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2 class="serif">Wide range of sculptures</h2>
+                    <p>We have the right type of sculpture for any outdoor environment that you may have.</p>
+                    <a href="collections.html" class="btn btn-outline-gold">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide" data-index="3">
+                <div class="slide-bg"><img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.43 PM (1).jpeg" alt="Transform"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2 class="serif">Transform your space with us</h2>
+                    <p>Your space will no longer look the same with our art pieces.</p>
+                    <a href="collections.html" class="btn btn-outline-gold">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="slide-dots" id="slide-dots"></div>
+            <div class="slide-counter" id="slide-counter">01 / 04</div>
+        </section>
+
+        <!-- ABOUT STATEMENT -->
+        <section class="about-statement section-pad" id="about-statement">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="serif">Unveil Your Artistic Self<br>With Us</h2>
+                </div>
+                <div class="reveal" style="transition-delay: 0.2s">
+                    <p class="statement-text">Art consists in the making of meaning through intelligent agency, eliciting an aesthetic response. It's a means of communication where language is not sufficient to describe. Welcome to Loox Art Hub, where we believe in the transformative power of art in luxury interiors.</p>
+                    <p class="statement-text">We are an organization with substantial experience offering Art Consultancy, Art Curation, Art Exposition, and Sculpture Installations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CURATED INSPIRATION — Marquee Gallery -->
+        <section class="marquee-section" id="marquee-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">Gallery</span>
+                    <h2 class="serif">Curated Inspiration</h2>
+                    <div class="separator"></div>
+                    <p>A closer look at our most breathtaking installations.</p>
+                </div>
+            </div>
+            <div class="marquee-wrapper">
+                <div class="marquee-track" id="homepage-marquee">
+                    <!-- Dynamically injected -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="featured-products section-pad" id="featured-products">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">New Season</span>
+                    <h2 class="serif">Transform Your Wall With Our<br>Hand-Selected Paintings</h2>
+                    <div class="separator"></div>
+                    <p>Introducing our latest products, made especially for the season. Shop your favorites before they're gone!</p>
+                </div>
+            </div>
+            <div class="products-grid stagger-children" id="homepage-featured-grid">
+                <!-- Dynamically injected -->
+            </div>
+            <div style="text-align: center; margin-top: 3rem; padding: 0 var(--container-pad);">
+                <a href="collections.html" class="btn btn-outline-gold">View All Collections</a>
+            </div>
+        </section>
+
+        <!-- SCULPTURES CTA BANNER -->
+        <section class="sculpture-banner reveal-scale" id="sculpture-banner">
+            <div class="banner-bg">
+                <img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM.jpeg" alt="Sculptures Collection">
+            </div>
+            <div class="banner-overlay"></div>
+            <div class="banner-content">
+                <h2 class="serif">SCULPTURES</h2>
+                <p>Explore our exclusive Sculptures that define your space and set a standard.</p>
+                <a href="collections.html?category=Sculptures" class="btn btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- SHOP BY COLLECTION -->
+        <section class="collection-section" id="shop-by-collection">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="overline">Collections</span>
+                    <h2 class="serif">Shop by Collection</h2>
+                    <div class="separator"></div>
+                </div>
+            </div>
+            <div class="collection-grid">
+                <div class="collection-card reveal-left" onclick="window.location.href='collections.html?category=Sculptures'">
+                    <img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM.jpeg" alt="Sculptures">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-label">
+                        <h3 class="serif">Sculptures</h3>
+                        <span class="view-link">View Collection →</span>
+                    </div>
+                </div>
+                <div class="collection-card reveal-right" onclick="window.location.href='collections.html?category=Paintings'">
+                    <img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM (1).jpeg" alt="Paintings">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-label">
+                        <h3 class="serif">Paintings</h3>
+                        <span class="view-link">View Collection →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES / VALUES -->
+        <section class="features-section" id="features">
+            <div class="feature-item reveal">
+                <div class="feature-icon">✦</div>
+                <h3 class="serif">Intentional design</h3>
+                <p>Everything we do starts with why</p>
+            </div>
+            <div class="feature-item reveal" style="transition-delay: 0.15s">
+                <div class="feature-icon">♡</div>
+                <h3 class="serif">Made with care</h3>
+                <p>We believe in building better</p>
+            </div>
+            <div class="feature-item reveal" style="transition-delay: 0.3s">
+                <div class="feature-icon">◈</div>
+                <h3 class="serif">A team with a goal</h3>
+                <p>Real people making great products</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-main">LOOX</span>
+                    <span class="logo-sub">ART HUB</span>
+                </div>
+                <p>Loox Art Hub delivers creative, customized, original artwork and art consulting for architects, interior designers, hospitality, and corporates.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <a href="index.html">Home</a>
+                <a href="collections.html">All Collections</a>
+                <a href="collections.html?category=Paintings">Paintings</a>
+                <a href="collections.html?category=Sculptures">Sculptures</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="clients.html">Our Clients</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Connected</h4>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/looxarthub" target="_blank" rel="noopener" title="Facebook">f</a>
+                    <a href="https://www.instagram.com/looxarthub" target="_blank" rel="noopener" title="Instagram">✦</a>
+                    <a href="https://www.linkedin.com/company/loox-art-hub/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Loox Art Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initHomePage();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,3514 @@
+[
+    {
+        "id": 1,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/7a.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 3.58.00 PM (1).jpeg"
+    },
+    {
+        "id": 3,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM.jpeg"
+    },
+    {
+        "id": 4,
+        "name": "Textured Bronze Sculpture",
+        "size": "14 x 17.5 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/6 size 14x17.5.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM (2).jpeg"
+    },
+    {
+        "id": 6,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.43 PM (1).jpeg"
+    },
+    {
+        "id": 7,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.51 PM.jpeg"
+    },
+    {
+        "id": 8,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM (2).jpeg"
+    },
+    {
+        "id": 9,
+        "name": "Modern Pop Art Portrait",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/8 8X11.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/17c.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Modern Pop Art Portrait",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/9 8X11.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/20d.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "14 x 14 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X14.JPG"
+    },
+    {
+        "id": 14,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM.jpeg"
+    },
+    {
+        "id": 15,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/41b.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/IMG_1419 (with frame).jpg"
+    },
+    {
+        "id": 17,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/22, 8x11.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/9b(1).jpg"
+    },
+    {
+        "id": 19,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "13 x 18 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/13X18.JPG"
+    },
+    {
+        "id": 20,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "14 x 11 inches",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X11.JPG"
+    },
+    {
+        "id": 21,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/16a.jpg"
+    },
+    {
+        "id": 22,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/36c.jpg"
+    },
+    {
+        "id": 23,
+        "name": "Serene Landscape Canvas",
+        "size": "14 x 11 inches",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X11 (2).JPG"
+    },
+    {
+        "id": 24,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.49 PM.jpeg"
+    },
+    {
+        "id": 25,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 3.57.59 PM.jpeg"
+    },
+    {
+        "id": 26,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/6a.jpg"
+    },
+    {
+        "id": 27,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "14 x 17.5 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/7 size 14x17.5.jpg"
+    },
+    {
+        "id": 28,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.52 PM.jpeg"
+    },
+    {
+        "id": 29,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.42 PM.jpeg"
+    },
+    {
+        "id": 30,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM (1).jpeg"
+    },
+    {
+        "id": 31,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "9 x 12 inches",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/9X12.JPG"
+    },
+    {
+        "id": 32,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/11b.jpg"
+    },
+    {
+        "id": 33,
+        "name": "Textured Bronze Sculpture",
+        "size": "10 x 12 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/10X12.JPG"
+    },
+    {
+        "id": 34,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/31b.jpg"
+    },
+    {
+        "id": 35,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM (1).jpeg"
+    },
+    {
+        "id": 36,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.49 PM (1).jpeg"
+    },
+    {
+        "id": 37,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/16, 8x11.jpg"
+    },
+    {
+        "id": 38,
+        "name": "Divine Aura Spiritual Art",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/23, 8X11.jpg"
+    },
+    {
+        "id": 39,
+        "name": "Modern Pop Art Portrait",
+        "size": "19 x 24 inches",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/19X24 (2).JPG"
+    },
+    {
+        "id": 40,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/30b.jpg"
+    },
+    {
+        "id": 41,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-04 at 11.00.26 AM.jpeg"
+    },
+    {
+        "id": 42,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/10b.jpg"
+    },
+    {
+        "id": 43,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "19 x 24 inches",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/19X24.JPG"
+    },
+    {
+        "id": 44,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.43 PM.jpeg"
+    },
+    {
+        "id": 45,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/26a.jpg"
+    },
+    {
+        "id": 46,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/13b.jpg"
+    },
+    {
+        "id": 47,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.37 PM (1).jpeg"
+    },
+    {
+        "id": 48,
+        "name": "Modern Pop Art Portrait",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/13, 8X11.jpg"
+    },
+    {
+        "id": 49,
+        "name": "Textured Bronze Sculpture",
+        "size": "12 x 16 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/1 size 12x16.jpg"
+    },
+    {
+        "id": 50,
+        "name": "Serene Landscape Canvas",
+        "size": "18 x 18 inches",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/18X18 (2).JPG"
+    },
+    {
+        "id": 51,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.38 PM (2).jpeg"
+    },
+    {
+        "id": 52,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM (2).jpeg"
+    },
+    {
+        "id": 53,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "14 x 17.5 inches",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/4 size 14x17.5.jpg"
+    },
+    {
+        "id": 54,
+        "name": "Serene Landscape Canvas",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/17,8x11.jpg"
+    },
+    {
+        "id": 55,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/20 , 8x11.jpg"
+    },
+    {
+        "id": 56,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/33b.jpg"
+    },
+    {
+        "id": 57,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/_1a.jpg"
+    },
+    {
+        "id": 58,
+        "name": "Textured Bronze Sculpture",
+        "size": "14 x 14 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X14 (4).JPG"
+    },
+    {
+        "id": 59,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/2a.jpg"
+    },
+    {
+        "id": 60,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/32b.jpg"
+    },
+    {
+        "id": 61,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/24b.jpg"
+    },
+    {
+        "id": 62,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 3.58.00 PM.jpeg"
+    },
+    {
+        "id": 63,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.51 PM (2).jpeg"
+    },
+    {
+        "id": 64,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/15, 8X11.jpg"
+    },
+    {
+        "id": 65,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/28b.jpg"
+    },
+    {
+        "id": 66,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.42 PM (1).jpeg"
+    },
+    {
+        "id": 67,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.44 PM (2).jpeg"
+    },
+    {
+        "id": 68,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.47 PM.jpeg"
+    },
+    {
+        "id": 69,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/12b.jpg"
+    },
+    {
+        "id": 70,
+        "name": "Textured Bronze Sculpture",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/18, 8x11.jpg"
+    },
+    {
+        "id": 71,
+        "name": "Modern Pop Art Portrait",
+        "size": "12 x 16 inches",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/2 size 12x16.jpg"
+    },
+    {
+        "id": 72,
+        "name": "Textured Bronze Sculpture",
+        "size": "5 x 25.5 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/22.5X25.5.JPG"
+    },
+    {
+        "id": 73,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.47 PM (2).jpeg"
+    },
+    {
+        "id": 74,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-04 at 10.57.36 AM.jpeg"
+    },
+    {
+        "id": 75,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/35b.jpg"
+    },
+    {
+        "id": 76,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/39a.jpg"
+    },
+    {
+        "id": 77,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/9b.jpg"
+    },
+    {
+        "id": 78,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "14 x 14 inches",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X14 (2).JPG"
+    },
+    {
+        "id": 79,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/19c.jpg"
+    },
+    {
+        "id": 80,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/15b.jpg"
+    },
+    {
+        "id": 81,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-04 at 10.57.00 AM.jpeg"
+    },
+    {
+        "id": 82,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/IMG-20201104-WA0038.jpg"
+    },
+    {
+        "id": 83,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.52 PM (2).jpeg"
+    },
+    {
+        "id": 84,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM (1).jpeg"
+    },
+    {
+        "id": 85,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "14 x 17.5 inches",
+        "price_str": "Rs. 5,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/5 size 14x17.5.jpg"
+    },
+    {
+        "id": 86,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM.jpeg"
+    },
+    {
+        "id": 87,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.37 PM.jpeg"
+    },
+    {
+        "id": 88,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/5b.jpg"
+    },
+    {
+        "id": 89,
+        "name": "Textured Bronze Sculpture",
+        "size": "12 x 16 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/3 12x16.jpg"
+    },
+    {
+        "id": 90,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.51 PM (1).jpeg"
+    },
+    {
+        "id": 91,
+        "name": "Textured Bronze Sculpture",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/21, 8x11.jpg"
+    },
+    {
+        "id": 92,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/8a.jpg"
+    },
+    {
+        "id": 93,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14c.jpg"
+    },
+    {
+        "id": 94,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/38b.jpg"
+    },
+    {
+        "id": 95,
+        "name": "Textured Bronze Sculpture",
+        "size": "30 x 24 inches",
+        "price_str": "Rs. 22,400.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/30X24.JPG"
+    },
+    {
+        "id": 96,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "18 x 18 inches",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/18X18.JPG"
+    },
+    {
+        "id": 97,
+        "name": "Serene Landscape Canvas",
+        "size": "5 x 20 inches",
+        "price_str": "Rs. 12,000.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/37, 18.5x20 canvas.jpg"
+    },
+    {
+        "id": 98,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14, 8X11.jpg"
+    },
+    {
+        "id": 99,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14b.jpg"
+    },
+    {
+        "id": 100,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "20 x 28 inches",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/24, 20x28.jpg"
+    },
+    {
+        "id": 101,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "14 x 14 inches",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/14X14 (3).JPG"
+    },
+    {
+        "id": 102,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/8b.jpg"
+    },
+    {
+        "id": 103,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/34b.jpg"
+    },
+    {
+        "id": 104,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-04 at 10.58.46 AM.jpeg"
+    },
+    {
+        "id": 105,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "8 x 11 inches",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/19, 8x11.jpg"
+    },
+    {
+        "id": 106,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.44 PM (1).jpeg"
+    },
+    {
+        "id": 107,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/8c.jpg"
+    },
+    {
+        "id": 108,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Paintings",
+        "image": "PAINTINGS/18b.jpg"
+    },
+    {
+        "id": 109,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9134.heic"
+    },
+    {
+        "id": 110,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9114.heic"
+    },
+    {
+        "id": 111,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9102.heic"
+    },
+    {
+        "id": 112,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9138.heic"
+    },
+    {
+        "id": 113,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9139.heic"
+    },
+    {
+        "id": 114,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9103.heic"
+    },
+    {
+        "id": 115,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9135.heic"
+    },
+    {
+        "id": 116,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9112.heic"
+    },
+    {
+        "id": 117,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9104.heic"
+    },
+    {
+        "id": 118,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9128.heic"
+    },
+    {
+        "id": 119,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9108.heic"
+    },
+    {
+        "id": 120,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9132.heic"
+    },
+    {
+        "id": 121,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9133.heic"
+    },
+    {
+        "id": 122,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9113.heic"
+    },
+    {
+        "id": 123,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9106.heic"
+    },
+    {
+        "id": 124,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9110.heic"
+    },
+    {
+        "id": 125,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9130.heic"
+    },
+    {
+        "id": 126,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9126.heic"
+    },
+    {
+        "id": 127,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9127.heic"
+    },
+    {
+        "id": 128,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9131.heic"
+    },
+    {
+        "id": 129,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9111.heic"
+    },
+    {
+        "id": 130,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9097.heic"
+    },
+    {
+        "id": 131,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9136.heic"
+    },
+    {
+        "id": 132,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9100.heic"
+    },
+    {
+        "id": 133,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9141.heic"
+    },
+    {
+        "id": 134,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9140.heic"
+    },
+    {
+        "id": 135,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Latest Collections",
+        "image": "PAINTINGS/Latest pics/IMG_9137.heic"
+    },
+    {
+        "id": 136,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2059.JPG"
+    },
+    {
+        "id": 137,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2058.JPG"
+    },
+    {
+        "id": 138,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2048.JPG"
+    },
+    {
+        "id": 139,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2060.JPG"
+    },
+    {
+        "id": 140,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2012.JPG"
+    },
+    {
+        "id": 141,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2039.JPG"
+    },
+    {
+        "id": 142,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2038.JPG"
+    },
+    {
+        "id": 143,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2035.JPG"
+    },
+    {
+        "id": 144,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_2041.JPG"
+    },
+    {
+        "id": 145,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2036.JPG"
+    },
+    {
+        "id": 146,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2037.JPG"
+    },
+    {
+        "id": 147,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2044.JPG"
+    },
+    {
+        "id": 148,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2045.JPG"
+    },
+    {
+        "id": 149,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2047.JPG"
+    },
+    {
+        "id": 150,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2052.JPG"
+    },
+    {
+        "id": 151,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2042.JPG"
+    },
+    {
+        "id": 152,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2056.JPG"
+    },
+    {
+        "id": 153,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2057.JPG"
+    },
+    {
+        "id": 154,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2043.JPG"
+    },
+    {
+        "id": 155,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2055.JPG"
+    },
+    {
+        "id": 156,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "New Arrivals",
+        "image": "PAINTINGS/NEW PAINTINGS /IMG_E2040.JPG"
+    },
+    {
+        "id": 157,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0032.jpg"
+    },
+    {
+        "id": 158,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/21b.jpg"
+    },
+    {
+        "id": 159,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/36 (1).jpg"
+    },
+    {
+        "id": 160,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0033.jpg"
+    },
+    {
+        "id": 161,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/17a.jpg"
+    },
+    {
+        "id": 162,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/7b.jpg"
+    },
+    {
+        "id": 163,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/17c.jpg"
+    },
+    {
+        "id": 164,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/21b (1).jpg"
+    },
+    {
+        "id": 165,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0031.jpg"
+    },
+    {
+        "id": 166,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20d.jpg"
+    },
+    {
+        "id": 167,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/17b.jpg"
+    },
+    {
+        "id": 168,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/7c.jpg"
+    },
+    {
+        "id": 169,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201029-WA0039.jpg"
+    },
+    {
+        "id": 170,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/16b.jpg"
+    },
+    {
+        "id": 171,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20c (1).jpg"
+    },
+    {
+        "id": 172,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0034.jpg"
+    },
+    {
+        "id": 173,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20a.jpg"
+    },
+    {
+        "id": 174,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0035.jpg"
+    },
+    {
+        "id": 175,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/28(1).jpg"
+    },
+    {
+        "id": 176,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0037.jpg"
+    },
+    {
+        "id": 177,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20c.jpg"
+    },
+    {
+        "id": 178,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/36b (1).jpg"
+    },
+    {
+        "id": 179,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20b.jpg"
+    },
+    {
+        "id": 180,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/37 (1).jpg"
+    },
+    {
+        "id": 181,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/36b.jpg"
+    },
+    {
+        "id": 182,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/9.jpg"
+    },
+    {
+        "id": 183,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/14.jpg"
+    },
+    {
+        "id": 184,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/28.jpg"
+    },
+    {
+        "id": 185,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/27a.jpg"
+    },
+    {
+        "id": 186,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18c (1).jpg"
+    },
+    {
+        "id": 187,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/29.jpg"
+    },
+    {
+        "id": 188,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/15.jpg"
+    },
+    {
+        "id": 189,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/35 (1).jpg"
+    },
+    {
+        "id": 190,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/26c.jpg"
+    },
+    {
+        "id": 191,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/26b.jpg"
+    },
+    {
+        "id": 192,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0042.jpg"
+    },
+    {
+        "id": 193,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/30b.jpg"
+    },
+    {
+        "id": 194,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/39.jpg"
+    },
+    {
+        "id": 195,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0040.jpg"
+    },
+    {
+        "id": 196,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/30a.jpg"
+    },
+    {
+        "id": 197,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/38.jpg"
+    },
+    {
+        "id": 198,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/21.jpg"
+    },
+    {
+        "id": 199,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/35.jpg"
+    },
+    {
+        "id": 200,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/38 (1).jpg"
+    },
+    {
+        "id": 201,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/24d.jpg"
+    },
+    {
+        "id": 202,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/25a.jpg"
+    },
+    {
+        "id": 203,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33a.jpg"
+    },
+    {
+        "id": 204,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/13c.jpg"
+    },
+    {
+        "id": 205,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/34.jpg"
+    },
+    {
+        "id": 206,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20.jpg"
+    },
+    {
+        "id": 207,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/36.jpg"
+    },
+    {
+        "id": 208,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/13a.jpg"
+    },
+    {
+        "id": 209,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33c.jpg"
+    },
+    {
+        "id": 210,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33b.jpg"
+    },
+    {
+        "id": 211,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/WhatsApp Image 2023-05-12 at 7.02.52 PM (1).jpeg"
+    },
+    {
+        "id": 212,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/23.jpg"
+    },
+    {
+        "id": 213,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/37.jpg"
+    },
+    {
+        "id": 214,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33.jpg"
+    },
+    {
+        "id": 215,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/27.jpg"
+    },
+    {
+        "id": 216,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/38a (1).jpg"
+    },
+    {
+        "id": 217,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/28a.jpg"
+    },
+    {
+        "id": 218,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/24c.jpg"
+    },
+    {
+        "id": 219,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/26.jpg"
+    },
+    {
+        "id": 220,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/32.jpg"
+    },
+    {
+        "id": 221,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18.jpg"
+    },
+    {
+        "id": 222,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/30.jpg"
+    },
+    {
+        "id": 223,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/29 (1).jpg"
+    },
+    {
+        "id": 224,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33a (1).jpg"
+    },
+    {
+        "id": 225,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/32a.jpg"
+    },
+    {
+        "id": 226,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/29(1).jpg"
+    },
+    {
+        "id": 227,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/34c (1).jpg"
+    },
+    {
+        "id": 228,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/24a.jpg"
+    },
+    {
+        "id": 229,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/25d.jpg"
+    },
+    {
+        "id": 230,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/20d (1).jpg"
+    },
+    {
+        "id": 231,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/19.jpg"
+    },
+    {
+        "id": 232,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/19b.jpg"
+    },
+    {
+        "id": 233,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/14d.jpg"
+    },
+    {
+        "id": 234,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/7.jpg"
+    },
+    {
+        "id": 235,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/19a.jpg"
+    },
+    {
+        "id": 236,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18e.jpg"
+    },
+    {
+        "id": 237,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/35a (1).jpg"
+    },
+    {
+        "id": 238,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/34a (1).jpg"
+    },
+    {
+        "id": 239,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18d (1).jpg"
+    },
+    {
+        "id": 240,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0038.jpg"
+    },
+    {
+        "id": 241,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/33c (1).jpg"
+    },
+    {
+        "id": 242,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/23a.jpg"
+    },
+    {
+        "id": 243,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0039.jpg"
+    },
+    {
+        "id": 244,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/35a.jpg"
+    },
+    {
+        "id": 245,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/9a.jpg"
+    },
+    {
+        "id": 246,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/15c.jpg"
+    },
+    {
+        "id": 247,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18d.jpg"
+    },
+    {
+        "id": 248,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/34a.jpg"
+    },
+    {
+        "id": 249,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG-20201104-WA0029.jpg"
+    },
+    {
+        "id": 250,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/18c.jpg"
+    },
+    {
+        "id": 251,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/IMG_1419 (31_x41_).jpg"
+    },
+    {
+        "id": 252,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/38a.jpg"
+    },
+    {
+        "id": 253,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/23a (1).jpg"
+    },
+    {
+        "id": 254,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/34c.jpg"
+    },
+    {
+        "id": 255,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/14a.jpg"
+    },
+    {
+        "id": 256,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Creatives",
+        "image": "PAINTINGS/CREATIVES/14b (2).jpg"
+    },
+    {
+        "id": 257,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.57 AM.jpeg"
+    },
+    {
+        "id": 258,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.47 AM.jpeg"
+    },
+    {
+        "id": 259,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0031.jpg"
+    },
+    {
+        "id": 260,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220616-WA0056.jpg"
+    },
+    {
+        "id": 261,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0050.jpg"
+    },
+    {
+        "id": 262,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.35 AM.jpeg"
+    },
+    {
+        "id": 263,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.25 AM.jpeg"
+    },
+    {
+        "id": 264,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0044.jpg"
+    },
+    {
+        "id": 265,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 10.21.10 AM.jpeg"
+    },
+    {
+        "id": 266,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0045.jpg"
+    },
+    {
+        "id": 267,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0051.jpg"
+    },
+    {
+        "id": 268,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.52 AM (1).jpeg"
+    },
+    {
+        "id": 269,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220616-WA0057.jpg"
+    },
+    {
+        "id": 270,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0032.jpg"
+    },
+    {
+        "id": 271,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0000.jpg"
+    },
+    {
+        "id": 272,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.47 AM (1).jpeg"
+    },
+    {
+        "id": 273,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.37 AM (1).jpeg"
+    },
+    {
+        "id": 274,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0047.jpg"
+    },
+    {
+        "id": 275,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0053.jpg"
+    },
+    {
+        "id": 276,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0052.jpg"
+    },
+    {
+        "id": 277,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0046.jpg"
+    },
+    {
+        "id": 278,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 10.21.09 AM.jpeg"
+    },
+    {
+        "id": 279,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220616-WA0054.jpg"
+    },
+    {
+        "id": 280,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220306-WA0009.jpg"
+    },
+    {
+        "id": 281,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0033.jpg"
+    },
+    {
+        "id": 282,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0027.jpg"
+    },
+    {
+        "id": 283,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.54 AM.jpeg"
+    },
+    {
+        "id": 284,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0077.jpg"
+    },
+    {
+        "id": 285,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0042.jpg"
+    },
+    {
+        "id": 286,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0056.jpg"
+    },
+    {
+        "id": 287,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0057.jpg"
+    },
+    {
+        "id": 288,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0043.jpg"
+    },
+    {
+        "id": 289,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220612-WA0004.jpg"
+    },
+    {
+        "id": 290,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.55 AM.jpeg"
+    },
+    {
+        "id": 291,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 10.21.08 AM.jpeg"
+    },
+    {
+        "id": 292,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0034.jpg"
+    },
+    {
+        "id": 293,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220611-WA0008.jpg"
+    },
+    {
+        "id": 294,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.46 AM.jpeg"
+    },
+    {
+        "id": 295,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.56 AM.jpeg"
+    },
+    {
+        "id": 296,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.24 AM.jpeg"
+    },
+    {
+        "id": 297,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220804-WA0018.jpg"
+    },
+    {
+        "id": 298,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.34 AM.jpeg"
+    },
+    {
+        "id": 299,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0055.jpg"
+    },
+    {
+        "id": 300,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0041.jpg"
+    },
+    {
+        "id": 301,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0040.jpg"
+    },
+    {
+        "id": 302,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0054.jpg"
+    },
+    {
+        "id": 303,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220804-WA0019.jpg"
+    },
+    {
+        "id": 304,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220611-WA0009.jpg"
+    },
+    {
+        "id": 305,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0035.jpg"
+    },
+    {
+        "id": 306,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0016.jpg"
+    },
+    {
+        "id": 307,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0024.jpg"
+    },
+    {
+        "id": 308,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0026.jpg"
+    },
+    {
+        "id": 309,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0025.jpg"
+    },
+    {
+        "id": 310,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0032.jpg"
+    },
+    {
+        "id": 311,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220618-WA0005.jpg"
+    },
+    {
+        "id": 312,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.36 AM.jpeg"
+    },
+    {
+        "id": 313,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.26 AM.jpeg"
+    },
+    {
+        "id": 314,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0015.jpg"
+    },
+    {
+        "id": 315,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.54 AM.jpeg"
+    },
+    {
+        "id": 316,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.44 AM.jpeg"
+    },
+    {
+        "id": 317,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0030.jpg"
+    },
+    {
+        "id": 318,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220618-WA0006.jpg"
+    },
+    {
+        "id": 319,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0014.jpg"
+    },
+    {
+        "id": 320,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.31 AM (1).jpeg"
+    },
+    {
+        "id": 321,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.27 AM.jpeg"
+    },
+    {
+        "id": 322,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.37 AM.jpeg"
+    },
+    {
+        "id": 323,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.28 AM (1).jpeg"
+    },
+    {
+        "id": 324,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.45 AM.jpeg"
+    },
+    {
+        "id": 325,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.55 AM.jpeg"
+    },
+    {
+        "id": 326,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0035.jpg"
+    },
+    {
+        "id": 327,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0034.jpg"
+    },
+    {
+        "id": 328,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0023.jpg"
+    },
+    {
+        "id": 329,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0011.jpg"
+    },
+    {
+        "id": 330,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.34 AM (1).jpeg"
+    },
+    {
+        "id": 331,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0013.jpg"
+    },
+    {
+        "id": 332,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0036.jpg"
+    },
+    {
+        "id": 333,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0009.jpg"
+    },
+    {
+        "id": 334,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0008.jpg"
+    },
+    {
+        "id": 335,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0037.jpg"
+    },
+    {
+        "id": 336,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220610-WA0012.jpg"
+    },
+    {
+        "id": 337,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.56 AM.jpeg"
+    },
+    {
+        "id": 338,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.53 AM.jpeg"
+    },
+    {
+        "id": 339,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.56 AM (1).jpeg"
+    },
+    {
+        "id": 340,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.26 AM (1).jpeg"
+    },
+    {
+        "id": 341,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0011.jpg"
+    },
+    {
+        "id": 342,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0010.jpg"
+    },
+    {
+        "id": 343,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.49 AM.jpeg"
+    },
+    {
+        "id": 344,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.59 AM.jpeg"
+    },
+    {
+        "id": 345,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.30 AM (1).jpeg"
+    },
+    {
+        "id": 346,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.56.01 AM.jpeg"
+    },
+    {
+        "id": 347,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0039.jpg"
+    },
+    {
+        "id": 348,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0012.jpg"
+    },
+    {
+        "id": 349,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.43 AM (1).jpeg"
+    },
+    {
+        "id": 350,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0013.jpg"
+    },
+    {
+        "id": 351,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220707-WA0007.jpg"
+    },
+    {
+        "id": 352,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0038.jpg"
+    },
+    {
+        "id": 353,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.32 AM.jpeg"
+    },
+    {
+        "id": 354,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.50 AM.jpeg"
+    },
+    {
+        "id": 355,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.40 AM.jpeg"
+    },
+    {
+        "id": 356,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.56.00 AM.jpeg"
+    },
+    {
+        "id": 357,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220304-WA0005.jpg"
+    },
+    {
+        "id": 358,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0028.jpg"
+    },
+    {
+        "id": 359,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0029.jpg"
+    },
+    {
+        "id": 360,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.23 AM.jpeg"
+    },
+    {
+        "id": 361,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.33 AM.jpeg"
+    },
+    {
+        "id": 362,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220304-WA0004.jpg"
+    },
+    {
+        "id": 363,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.41 AM.jpeg"
+    },
+    {
+        "id": 364,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.51 AM.jpeg"
+    },
+    {
+        "id": 365,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.23 AM (1).jpeg"
+    },
+    {
+        "id": 366,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.52 AM.jpeg"
+    },
+    {
+        "id": 367,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220304-WA0006.jpg"
+    },
+    {
+        "id": 368,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.58 AM.jpeg"
+    },
+    {
+        "id": 369,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.48 AM.jpeg"
+    },
+    {
+        "id": 370,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220304-WA0007.jpg"
+    },
+    {
+        "id": 371,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.33 AM.jpeg"
+    },
+    {
+        "id": 372,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220611-WA0010.jpg"
+    },
+    {
+        "id": 373,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0022.jpg"
+    },
+    {
+        "id": 374,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.56.02 AM.jpeg"
+    },
+    {
+        "id": 375,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0078.jpg"
+    },
+    {
+        "id": 376,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0087.jpg"
+    },
+    {
+        "id": 377,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0059.jpg"
+    },
+    {
+        "id": 378,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0058.jpg"
+    },
+    {
+        "id": 379,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0086.jpg"
+    },
+    {
+        "id": 380,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.53 AM.jpeg"
+    },
+    {
+        "id": 381,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.43 AM.jpeg"
+    },
+    {
+        "id": 382,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.31 AM.jpeg"
+    },
+    {
+        "id": 383,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.21 AM.jpeg"
+    },
+    {
+        "id": 384,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0023.jpg"
+    },
+    {
+        "id": 385,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.50 AM (1).jpeg"
+    },
+    {
+        "id": 386,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.45 AM (1).jpeg"
+    },
+    {
+        "id": 387,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0021.jpg"
+    },
+    {
+        "id": 388,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220614-WA0002.jpg"
+    },
+    {
+        "id": 389,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220804-WA0017.jpg"
+    },
+    {
+        "id": 390,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0084.jpg"
+    },
+    {
+        "id": 391,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.28 AM.jpeg"
+    },
+    {
+        "id": 392,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.38 AM.jpeg"
+    },
+    {
+        "id": 393,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0085.jpg"
+    },
+    {
+        "id": 394,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.31 AM.jpeg"
+    },
+    {
+        "id": 395,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220804-WA0016.jpg"
+    },
+    {
+        "id": 396,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220614-WA0003.jpg"
+    },
+    {
+        "id": 397,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0020.jpg"
+    },
+    {
+        "id": 398,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.59 AM (1).jpeg"
+    },
+    {
+        "id": 399,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0018.jpg"
+    },
+    {
+        "id": 400,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0024.jpg"
+    },
+    {
+        "id": 401,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.40 AM (1).jpeg"
+    },
+    {
+        "id": 402,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.57.51 AM.jpeg"
+    },
+    {
+        "id": 403,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.30 AM (1).jpeg"
+    },
+    {
+        "id": 404,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.30 AM.jpeg"
+    },
+    {
+        "id": 405,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0062.jpg"
+    },
+    {
+        "id": 406,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.39 AM.jpeg"
+    },
+    {
+        "id": 407,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.29 AM.jpeg"
+    },
+    {
+        "id": 408,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220616-WA0058.jpg"
+    },
+    {
+        "id": 409,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0025.jpg"
+    },
+    {
+        "id": 410,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0019.jpg"
+    },
+    {
+        "id": 411,
+        "name": "Textured Bronze Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 22,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.33 AM (1).jpeg"
+    },
+    {
+        "id": 412,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0027.jpg"
+    },
+    {
+        "id": 413,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220614-WA0004.jpg"
+    },
+    {
+        "id": 414,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.39 AM (1).jpeg"
+    },
+    {
+        "id": 415,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0060.jpg"
+    },
+    {
+        "id": 416,
+        "name": "Abstract Chaos Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 5,400.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0048.jpg"
+    },
+    {
+        "id": 417,
+        "name": "Modern Pop Art Portrait",
+        "size": "Various Sizes",
+        "price_str": "Rs. 4,800.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0082.jpg"
+    },
+    {
+        "id": 418,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220609-WA0083.jpg"
+    },
+    {
+        "id": 419,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0049.jpg"
+    },
+    {
+        "id": 420,
+        "name": "Abstract Mindful Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 8,122.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220825-WA0061.jpg"
+    },
+    {
+        "id": 421,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220303-WA0017.jpg"
+    },
+    {
+        "id": 422,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.42 AM.jpeg"
+    },
+    {
+        "id": 423,
+        "name": "Abstract Ganesha Pen Drawing Artwork",
+        "size": "Various Sizes",
+        "price_str": "Rs. 2,430.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.52 AM.jpeg"
+    },
+    {
+        "id": 424,
+        "name": "Serene Landscape Canvas",
+        "size": "Various Sizes",
+        "price_str": "Rs. 12,000.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220706-WA0026.jpg"
+    },
+    {
+        "id": 425,
+        "name": "Divine Aura Spiritual Art",
+        "size": "Various Sizes",
+        "price_str": "Rs. 9,500.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.58.29 AM.jpeg"
+    },
+    {
+        "id": 426,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/WhatsApp Image 2022-11-22 at 9.55.30 AM.jpeg"
+    },
+    {
+        "id": 427,
+        "name": "Abstract Island Acrylic Painting",
+        "size": "Various Sizes",
+        "price_str": "Rs. 16,200.00",
+        "category": "Canvas Prints",
+        "image": "PAINTINGS/PRINTS ON CANVAS/IMG-20220705-WA0028.jpg"
+    },
+    {
+        "id": 428,
+        "name": "White Blooming Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 225,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.48 PM.jpeg"
+    },
+    {
+        "id": 429,
+        "name": "Grey Natural Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 105,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.51 PM.jpeg"
+    },
+    {
+        "id": 430,
+        "name": "Peach Nature Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 50,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM.jpeg"
+    },
+    {
+        "id": 431,
+        "name": "Bonsai Tree Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 75,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.50 PM (2).jpeg"
+    },
+    {
+        "id": 432,
+        "name": "White Bull Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 45,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.49 PM.jpeg"
+    },
+    {
+        "id": 433,
+        "name": "White Lean Bull Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 55,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.52 PM.jpeg"
+    },
+    {
+        "id": 434,
+        "name": "Black Bull Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 75,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.43 PM (1).jpeg"
+    },
+    {
+        "id": 435,
+        "name": "Sleek Nature Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 60,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.42 PM.jpeg"
+    },
+    {
+        "id": 436,
+        "name": "Rising Black Bull Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 45,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 3.57.59 PM.jpeg"
+    },
+    {
+        "id": 437,
+        "name": "Shiva Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 135,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 3.58.00 PM (1).jpeg"
+    },
+    {
+        "id": 438,
+        "name": "Architectural Myth Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 80,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM (1).jpeg"
+    },
+    {
+        "id": 439,
+        "name": "Dancing Figure Sculpture",
+        "size": "Various Sizes",
+        "price_str": "Rs. 40,000.00",
+        "category": "Sculptures",
+        "image": "PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM (2).jpeg"
+    }
+]

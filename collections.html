@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections — Loox Art Hub</title>
+    <meta name="description" content="Explore our curated collections of paintings, sculptures, and original artwork at Loox Art Hub.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="page-loader">
+        <div class="loader-logo">
+            <span class="logo-main">LOOX</span>
+            <span class="logo-sub">ART HUB</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="site-nav" id="site-nav">
+        <a href="index.html" class="nav-logo" id="nav-logo">
+            <span class="logo-main">LOOX</span>
+            <span class="logo-sub">ART HUB</span>
+        </a>
+        <div class="nav-links" id="nav-links-desktop">
+            <a href="index.html">Home</a>
+            <a href="collections.html" class="active">Collections</a>
+            <a href="clients.html">Our Clients</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="nav-icons">
+            <button class="nav-icon-btn" title="Search">🔍</button>
+            <button class="nav-icon-btn" title="Account">👤</button>
+            <button class="nav-icon-btn" title="Cart">🛍️</button>
+            <div class="hamburger" id="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="clients.html">Our Clients</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="PAINTINGS/WhatsApp Image 2023-05-12 at 7.02.45 PM (2).jpeg" alt="Collections">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <p class="breadcrumb"><a href="index.html">Home</a> &mdash; Collections</p>
+            <h1 class="serif" id="collection-title">All Collections</h1>
+        </div>
+    </section>
+
+    <main>
+        <!-- Filters -->
+        <div class="filter-bar" id="filter-controls">
+            <!-- Dynamically injected -->
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid stagger-children" id="product-grid">
+            <!-- Dynamically injected -->
+        </div>
+
+        <div style="text-align: center; padding: 2rem 0 var(--section-pad);">
+            <!-- Pagination or load more could go here -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-main">LOOX</span>
+                    <span class="logo-sub">ART HUB</span>
+                </div>
+                <p>Loox Art Hub delivers creative, customized, original artwork and art consulting for architects, interior designers, hospitality, and corporates.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <a href="index.html">Home</a>
+                <a href="collections.html">All Collections</a>
+                <a href="collections.html?category=Paintings">Paintings</a>
+                <a href="collections.html?category=Sculptures">Sculptures</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="clients.html">Our Clients</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Connected</h4>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/looxarthub" target="_blank" rel="noopener">f</a>
+                    <a href="https://www.instagram.com/looxarthub" target="_blank" rel="noopener">✦</a>
+                    <a href="https://www.linkedin.com/company/loox-art-hub/" target="_blank" rel="noopener">in</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Loox Art Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initCollectionsPage();
+        });
+    </script>
+</body>
+</html>
